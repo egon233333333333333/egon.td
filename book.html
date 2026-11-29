@@ -39,7 +39,7 @@ body {
 }
 
 .content-container {
-  border: 1px solid grey;
+  border: 3px ridge #5A3825;
   background-color: #EBE4E4;
   padding: 20px;
   margin-top: 20px;
@@ -257,7 +257,7 @@ async function loadBooks() {
 
       const editBtn = document.createElement("button");
 
-      editBtn.textContent = "Edit";
+      editBtn.textt = "Edit";
 
       editBtn.onclick = () => {
         editBook(id, b.title, b.author, b.url);
@@ -265,7 +265,7 @@ async function loadBooks() {
 
       const deleteBtn = document.createElement("button");
 
-      deleteBtn.textContent = "Delete";
+      deleteBtn.textt = "Delete";
 
       deleteBtn.onclick = () => {
         deleteBook(id);
