@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="https://i.pinimg.com/736x/25/65/d1/2565d1c3b2f7141bfdcdca78154656e8.jpg" type="image/jpeg">
+  <title>about - egon.td</title>
+
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 16px;
+      line-height: 1.4;
+      background-color: #877360;
+      margin: 0;
+      padding: 0 8px 30px;
+      color: #000;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ===== HEADER (header.js uses these classes) ===== */
+    #header {
+      background-image: url("https://img.magnific.com/free-vector/abstract-grainy-background_474888-6925.jpg?semt=ais_hybrid&w=740&q=80");
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header-s {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .header-s a {
+      color: #F5E9C8;
+      font-family: "Courier New", monospace;
+      text-decoration: none;
+      text-shadow: 1px 1px 0 #000;
+    }
+
+    .header-s a:hover {
+      color: #FFF073;
+      text-decoration: underline;
+    }
+
+    .title a {
+      color: #FFF073;
+      text-decoration: none;
+      text-shadow: 1px 1px 0 #000;
+    }
+
+    .subtitle a {
+      color: #F5E9C8;
+      font-family: "Courier New", monospace;
+      text-decoration: none;
+      text-shadow: 1px 1px 0 #000;
+    }
+
+    /* ===== MAIN BOX ===== */
+    .content-container {
+      border: 3px ridge #5A3825;
+      background-color: #EBE4E4;
+      padding: 20px 24px;
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .content-container a:link    { color: #0000EE; text-decoration: underline; }
+    .content-container a:visited { color: #551A8B; }
+    .content-container a:hover   { color: #CC0000; }
+
+    h2 {
+      color: #5A3825;
+      font-size: 1.6em;
+      font-weight: normal;
+      margin: 0 0 10px;
+      text-align: center;
+    }
+
+    h3 {
+      color: #5A3825;
+      font-size: 1.15em;
+      margin: 26px 0 8px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid #5A3825;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #5A3825;
+      margin: 16px 0;
+    }
+
+    ul {
+      list-style: none;
+      margin: 8px 0;
+      padding-left: 0;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .intro {
+      margin: 0 0 14px;
+    }
+
+    /* ===== ABOUT-SPECIFIC ===== */
+    .portrait {
+      float: right;
+      width: 180px;
+      margin: 4px 0 12px 18px;
+      text-align: center;
+      font-size: 0.8em;
+      font-family: "Courier New", monospace;
+    }
+
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 2px ridge #5A3825;
+      margin-bottom: 4px;
+    }
+
+    table.facts {
+      border-collapse: collapse;
+      margin: 8px 0;
+      width: 100%;
+    }
+
+    table.facts td {
+      border: 1px solid #5A3825;
+      padding: 4px 8px;
+      vertical-align: top;
+    }
+
+    table.facts td:first-child {
+      width: 30%;
+      background-color: #D9CFC4;
+      font-family: "Courier New", monospace;
+      font-size: 0.9em;
+    }
+
+    .clear { clear: both; }
+
+    .note {
+      font-family: "Courier New", monospace;
+      font-size: 0.85em;
+      color: #5A3825;
+      text-align: center;
+      margin: 20px 0 0;
+    }
+
+    /* ===== 88x31 BUTTONS ===== */
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      margin: 28px 0 10px;
+    }
+
+    .buttons img {
+      width: 88px;
+      height: 31px;
+      border: 0;
+      image-rendering: pixelated;
+    }
+
+    /* ===== FOOTER ===== */
+    .login {
+      text-align: right;
+      font-size: 0.8em;
+      margin: 14px 0 0;
+    }
+
+    .content-container .login a { color: #877360; }
+    .content-container .login a:hover { color: #CC0000; }
+
+    @media (max-width: 520px) {
+      .portrait { float: none; margin: 0 auto 14px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div id="site-header"></div>
+    <script src="header.js"></script>
+
+    <div class="content-container">
+
+      <h2>about</h2>
+      <hr>
+
+      <div class="portrait">
+        <img src="me.jpg" alt="egon">
+        [ me, [year] ]
+      </div>
+
+      <p class="intro">
+        Hello, I'm <b>[your name]</b>, also known online as <b>egon.td</b>.
+        I'm based in [city, country] and I spend most of my time [doing X, Y and Z].
+      </p>
+
+      <p>
+        <b>EGON.TD</b> started in [year] as a place to keep the things I find
+        interesting away from the algorithm-driven modern web. No feeds, no
+        tracking, no likes. Just a pile of links, notes and half-finished
+        projects that I add to whenever I feel like it.
+      </p>
+
+      <p>
+        [A short paragraph about your background, what you do, or what you're
+        into. Keep it casual, like you're talking to a visitor who wandered in
+        from wiby.]
+      </p>
+
+      <div class="clear"></div>
+
+      <h3>quick facts</h3>
+      <table class="facts">
+        <tr><td>name</td><td>[your name]</td></tr>
+        <tr><td>handle</td><td>egon.td</td></tr>
+        <tr><td>location</td><td>[city, country]</td></tr>
+        <tr><td>languages</td><td>[English, Filipino, ...]</td></tr>
+        <tr><td>interests</td><td>[volleyball, chess, film photography, reading, ...]</td></tr>
+        <tr><td>currently</td><td>[reading / watching / building / listening to ...]</td></tr>
+      </table>
+
+      <h3>about this site</h3>
+      <ul>
+        <li>- hand-coded in plain HTML and CSS, no frameworks, no analytics</li>
+        <li>- best viewed in anything that still renders a table</li>
+        <li>- last updated: [month day, year]</li>
+      </ul>
+
+      <h3>what you'll find here</h3>
+      <ul>
+        <li><a href="works.html">works</a> - things I've made</li>
+        <li><a href="https://egontd.blogspot.com/">commonplace</a> - quotes, notes and clippings</li>
+        <li><a href="book.html">ole-mole reading and media</a> - what I'm reading and watching</li>
+        <li><a href="ramblings.html">ramblings</a> - longer thoughts</li>
+        <li><a href="gallery.html">gallery</a> - photos</li>
+      </ul>
+
+      <h3>contact</h3>
+      <ul>
+        <li>email: <a href="mailto:you@example.com">you@example.com</a></li>
+        <li><a href="https://www.instagram.com/kucio40/">instagram</a></li>
+        <li><a href="https://www.are.na/egon-t/channels">are.na</a></li>
+        <li><a href="guestbook.html">or just sign the guestbook</a></li>
+      </ul>
+
+      <p class="note">[ <a href="index.html">back to the front page</a> ]</p>
+
+      <div class="buttons">
+        <a href="https://wiby.me/"><img src="wiby.gif" width="88" height="31" alt="wiby"></a>
+        <a href="guestbook.html"><img src="viewguestbook.gif" width="88" height="31" alt="guestbook"></a>
+      </div>
+
+      <p class="login"><a href="login.html">login</a></p>
+
+    </div>
+  </div>
+</body>
+</html>
+
